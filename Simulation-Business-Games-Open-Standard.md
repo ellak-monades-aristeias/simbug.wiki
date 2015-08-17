@@ -1,5 +1,3 @@
-#SIMBUG Open Standard
-
 ##Open Standard Components
 A SIMBUG is composed of **structural static elements** and of a **dynamic aspect** concering the communication of the game's business logic with the presentation layer.
 
