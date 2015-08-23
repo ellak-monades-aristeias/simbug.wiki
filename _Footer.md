@@ -1,2 +1,1 @@
----
 \- - - - - SIMBUG: Simulation Business Games - - - - -
