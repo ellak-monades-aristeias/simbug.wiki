@@ -1,5 +1,3 @@
-# SIMBUG, Simulation Business Game Framework
-
 ##What is SIMBUG
 A SIMBUG is an acronym for a *Simulation Business Game*. SIMBUG is related to [serious or applied games](https://en.wikipedia.org/wiki/Serious_game), i.e. games designed for a primary purpose other than pure entertainment and are used to enhance learning in business education.
 
