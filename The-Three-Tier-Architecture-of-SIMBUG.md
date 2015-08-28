@@ -1,5 +1,3 @@
-## The Three-Tier Architecture of SIMBUG
-
 ![simbug_architecture](https://cloud.githubusercontent.com/assets/13544631/9016385/802dad20-37d9-11e5-9734-c3f99318b96b.png)
 
 ### The Business Logic Layer
