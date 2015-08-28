@@ -4,9 +4,9 @@ SIMBUG is an acronym for a *Simulation Business Game*. It is addressed to [serio
 SIMBUG aims to relieve educators from the burden of possessing several computing and programming skills in order to create a "serious game". Using SIMBUG they will be free to focus on their education goal and any corresponding pedagogical design principles
 
 ###What I should read to understand SIMBUG
-SIMBUG is built upon a "serious game model", i.e. an abstract conceptualization of what any serious game has in common. So you should [read this first](https://github.com/ellak-monades-aristeias/simbug/wiki/SIMBUG-serious-game-model) in order to grasp the base concepts.
+SIMBUG is built upon a "serious game model", i.e. an abstract conceptualization of what any serious game has in common. So you should [read this first](https://github.com/ellak-monades-aristeias/simbug/wiki/The-Serious-Game-Abstract-Model) in order to grasp the base concepts.
 
-SIMBUG software infrastructure is based on the so called 3-tier architecture. So [reading the details](https://github.com/ellak-monades-aristeias/simbug/wiki/SIMBUG-3-Tier-Architecture) will give you a clear understanding of the concept of SIMBUG functionality.
+SIMBUG software infrastructure is based on the so called 3-tier architecture. So [reading the details](https://github.com/ellak-monades-aristeias/simbug/wiki/The-Three-Tier-Architecture-of-SIMBUG) will give you a clear understanding of the concept of SIMBUG functionality.
 
 Finally, the core of SIMBUG is given in the Open Standard, providing more technical details (see the Table of Contents on the right).
 
