@@ -7,8 +7,13 @@ All the details of the game logic are defined in this layer. Those details are:
 2. What are the details of the game structure:
   1. How many turns to finish ?
   2. What is (if any) the time limit for each turn ?
-3. Which are the player choices variables
-4. ...
+3. Which are the players-choice-variables
+4. Which are the players-state-variables
+5. Which are the world-state-variables
+6. Which are the external-data and their retrieval methods
+7. Which are the configuration-data and their values
+8. Which are the random-number-generators
+9. Which is the advance-turn-algorithm of the game
 
 ### The Data Storage Layer
 For any Turn-based serious game, several information should reasonably recorded:
