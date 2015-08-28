@@ -21,6 +21,9 @@ For any turn-based serious game, all kind of variables' current values (players-
 The recording will greatly be enhanced by the use of some kind of database. The schema of this database can easily be derived from the given business logic of the game.
 
 
-
 ### The Presentation Layer
-In this layer 
+In this layer the players are interacting with the business logic layer. 
+
+This layer is difficult to be standardized, since almost any game-case has unique requirements and features on how this interaction will take place (e.g. special reports, side-information, etc.)
+
+Because we recognize that for educators this is a very important layer and at the same time requires special skills, in future releases of SIMBUG a standard presentation layer will be crafted.
