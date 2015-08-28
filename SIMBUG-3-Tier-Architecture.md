@@ -1,1 +1,1 @@
-## The Three-Tier Architecture of SIMBUg
+## The Three-Tier Architecture of SIMBUG
