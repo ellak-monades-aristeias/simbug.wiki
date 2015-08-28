@@ -13,5 +13,5 @@
   * Introduction
   * API
 * Appendix
-  * Glossary
+  * [Glossary](https://github.com/ellak-monades-aristeias/simbug/wiki/Glossary)
   * Contributors
