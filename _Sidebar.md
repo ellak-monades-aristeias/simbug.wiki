@@ -12,6 +12,6 @@
 * Restful Server
   * Introduction
   * API
-* Appendixes
+* Appendix
   * Glossary
   * Contributors
