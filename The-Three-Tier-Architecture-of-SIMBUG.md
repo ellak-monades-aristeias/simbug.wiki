@@ -2,6 +2,7 @@
 
 ### The Business Logic Layer
 All the details of the game logic are defined in this layer. Those details are:
+
 1. Who are the players, defined by an unique identification code (e.g. uuid, email, etc.)
 2. What are the details of the game structure:
   1. How many turns to finish ?
