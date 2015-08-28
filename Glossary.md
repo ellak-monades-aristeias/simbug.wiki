@@ -1,4 +1,4 @@
-* **Game **will refer to the business logic and will be fully defined in a definition file.
+* *Game* will refer to the business logic and will be fully defined in a definition file.
 
 * **Game realization ** will pertain to a play-cycle of a game. 
 
