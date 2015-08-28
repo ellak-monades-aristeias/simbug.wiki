@@ -16,9 +16,10 @@ All the details of the game logic are defined in this layer. Those details are:
 9. Which is the advance-turn-algorithm of the game
 
 ### The Data Storage Layer
-For any Turn-based serious game, several information should reasonably recorded:
-* The values selected by the players on each turn, for the decision variables
-* 
+For any turn-based serious game, all kind of variables' current values (players-choice-variables, players-state-variables, world-state-variables) should reasonably recorded in the turn-advance of the game. This is a reasonable clause since the game creator might use this kind of data for drawing conclusions. 
+
+The recording will greatly be enhanced by the use of some kind of database. The schema of this database can easily be derived from the given business logic of the game.
+
 
 
 ### The Presentation Layer
