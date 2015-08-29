@@ -1,7 +1,7 @@
 ### Table of Contents
 
 * SIMBUG
-  * [Introduction] (https://github.com/ellak-monades-aristeias/simbug/wiki/Introduction) 
+  * [Introduction] (https://github.com/ellak-monades-aristeias/simbug/wiki/) 
   * [A serious game model] (https://github.com/ellak-monades-aristeias/simbug/wiki/The-Serious-Game-Abstract-Model)
   * [3-tier Architecture](https://github.com/ellak-monades-aristeias/simbug/wiki/The-Three-Tier-Architecture-of-SIMBUG)
 * Open Standard
