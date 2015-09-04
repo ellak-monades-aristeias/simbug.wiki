@@ -32,9 +32,31 @@ This will not be implemented in the current version of SIMBUG RESTful server.
 User-defined random number Generators (i.e. one can create a gaussian random number generator).
 This will not be implemented in the current version of SIMBUG RESTful server.
 
-###ChoicesToStateAlgorithm
-This is the algorithm defining the feedback loop between the player choices and their state and the state of the world
-The algorithm is written in a javascript-like syntax.
+####ChoicesToStateAlgorithm
+This is the algorithm defining the feedback loop between the player choices and the state variables (players' and world)
+The algorithm is written in javascript syntax.
 It contains two parts:
 * the world state update that is run once
 * the players state updates, run for every user
+
+#####NUM_PLAYERS()
+Number of Players 
+
+#####CUR_TURN()
+Function that returns the Current Turn Count 
+
+#####TOTAL_TURNS()
+Current Turn Count 
+
+#####AVERAGE()
+Function that calculates the average of a player variable over all players
+
+#####MIN(), MAX()
+Function that calculates the minimum/maximum of a player variable over all players
+
+#####TURN_WORLD_VALUE(variable_name,turn_count)
+Function that return the value of a world variable on a specific turn count. Return zero if the turn count is not yet reached in the game realization.
+
+#####PLAYER_VALUE(player_variable_name,turn_count,player_uuid)
+Function that returns the value of a user variable
+
