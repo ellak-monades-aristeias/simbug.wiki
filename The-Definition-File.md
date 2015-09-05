@@ -15,6 +15,9 @@ On can validate his/hers game definition file through [this xsd schema](https://
 The parameters that are defined for a game. In a programming context they are equivalent to constants. 
 Any of those parameter are of type "ParameterType".
 
+####PlayerChoiceVariables
+Variables that the players select
+
 ####PlayerStateVariables
 Variables that are attached to a player but are not directly affected by him. 
 They represent the state of any player.
@@ -35,8 +38,11 @@ This will not be implemented in the current version of SIMBUG RESTful server.
 ####ChoicesToStateAlgorithm
 This is the algorithm, written in javascript, defining the feedback loop between the player choices and the state variables (players' and world)
 The RESTful server runs this script in the follow steps:
+
 1. It adds to the script namespace
- all configuration parameters in the named array CONFIG[]
+   1. all Configuration parameters in the object CONFIG[**par**], where **par** is the name of the ConfigurationParameter
+   2. all PlayerChoiceVariables in the named array PLAYER_CHOICE_VARIABLES[**var**][**pl**][**r**] where **var** is the name of the PlayerChoiceVariable, **pl** is the uuid of a player and  **r** is the round number. Thus the algorithm has access to the full history (up to the current turn of the game) of choices of all players
+
 2. It adds to the 
 
 #####NUM_PLAYERS()
