@@ -33,11 +33,11 @@ User-defined random number Generators (i.e. one can create a gaussian random num
 This will not be implemented in the current version of SIMBUG RESTful server.
 
 ####ChoicesToStateAlgorithm
-This is the algorithm defining the feedback loop between the player choices and the state variables (players' and world)
-The algorithm is written in javascript syntax.
-It contains two parts:
-* the world state update that is run once
-* the players state updates, run for every user
+This is the algorithm, written in javascript, defining the feedback loop between the player choices and the state variables (players' and world)
+The RESTful server runs this script in the follow steps:
+1. It adds to the script namespace
+ all configuration parameters in the named array CONFIG[]
+2. It adds to the 
 
 #####NUM_PLAYERS()
 Number of Players 
