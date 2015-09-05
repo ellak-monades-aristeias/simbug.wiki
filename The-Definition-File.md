@@ -49,4 +49,10 @@ The RESTful server runs this script in the follow steps:
         2. INFO.cur_turn is an integer giving the current turn count. So for example in the beginning of the game, where nothing has happened, INFO.cur_turn = 0. This will be the value until we advance one turn and INFO.cur_turn = 1 
         3. INFO.total_turns is the number of the last turn
 
+2. It runs the script
+
+3. It expects that the final statement of the script will be an object named RESULTS[**xx**][**var**][*pl**]. **xx** can take two values: "WorldStateVariables" and "PlayerStateVariables". In both cases, **var** is the name of the variable. If **xx**=="WorldStateVariables" then there is no **pl** dimension. 
+
+4. It reads the RESULTS and update the data layer accordingly
+
 
