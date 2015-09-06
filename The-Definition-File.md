@@ -48,6 +48,7 @@ The RESTful server runs this script in the follow steps:
         1. INFO.num_players is the number of players taking part in the game session
         2. INFO.cur_turn is an integer giving the current turn count. So for example in the beginning of the game, where nothing has happened, INFO.cur_turn = 0. This will be the value until we advance one turn and INFO.cur_turn = 1 
         3. INFO.total_turns is the number of the last turn
+        4. INFO.players[] is an array of the uuid of the Players of the game session. For example, INFO.players[0]='5645645-546456', INFO.players[1]='8818282-88859', etc.
 
 2. It runs the script
 
