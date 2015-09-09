@@ -11,6 +11,8 @@ A game definition file is an xml file containing the structural elements of a ga
 
 On can validate his/hers game definition file through [this xsd schema](https://github.com/ellak-monades-aristeias/simbug/blob/master/java-definitions/src/gr/aua/simbug/definition/definition.xsd).
 
+A "hello world" example of a definition file is given [here](https://github.com/ellak-monades-aristeias/simbug/tree/master/java-definitions/src/gr/aua/simbug/examples/hello_world)
+
 ####Configuration
 The parameters that are defined for a game. In a programming context they are equivalent to constants. 
 Any of those parameter are of type "ParameterType".
