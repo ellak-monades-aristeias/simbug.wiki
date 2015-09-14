@@ -1,5 +1,1 @@
-The player(s) makes a choice from a number(?) of variables and gives a “Player Choice Variable”.
-The main algorithm (PlayerChoice to WorldState Algorithm) gets that variable and calculates elements to update the output data named “User State Variables” and “World State Variables”.
-The first type of variables is attached to a player but are not directly affected by him. They represent the state of any player. Their conceptual meaning are the result of (all) players’ actions to a specific player. The second type of variables is attached to the whole game. Their conceptual meaning are the results of (all) players actions to a specific aspect of the game environment.
-
-In order to calculate these variables, the algorithm must get parameters from a “Configuration Data” and  from “External Data” . The configuration data parameters are defined for a game (as a constant?)  and the external data parameter receives their value through a web service. Also, each player is defined by a number that is generated from a “Random Number Generator” and is given in the main algorithm too. The last three parameters that are given to the algorithm will not be implemented in the current version of SIMBUG RESTful server.`
+---
