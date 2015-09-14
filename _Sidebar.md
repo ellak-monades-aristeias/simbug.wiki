@@ -10,6 +10,7 @@
   * Dynamic Aspects
 * Restful Server
   * Introduction
+  * [UML Diagrams](https://github.com/ellak-monades-aristeias/simbug/wiki/Restful-Server-UML)
   * [API](https://github.com/ellak-monades-aristeias/simbug/wiki/Restful-Server---API)
 * Appendix
   * [Glossary](https://github.com/ellak-monades-aristeias/simbug/wiki/Glossary)
