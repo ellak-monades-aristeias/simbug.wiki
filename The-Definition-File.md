@@ -47,9 +47,9 @@ The RESTful server runs this script in the follow steps:
    3. all PlayerStateVariables in the object PLAYER_STATE_VARIABLES[**var**][**pl**][**r**]. Be careful that for the current turn the state variables are not yet defined
    4. all WorldStateVariables in the object WORLD_STATE_VARIABLES[**var**][**pl**][**r**]
    5. a special object called INFO, where 
-        1. INFO.num_players is the number of players taking part in the game session
-        2. INFO.cur_turn is an integer giving the current turn count. So for example in the beginning of the game, where nothing has happened, INFO.cur_turn = 0. This will be the value until we advance one turn and INFO.cur_turn = 1 
-        3. INFO.players[] is an array of the uuid of the Players of the game session. For example, INFO.players[0]='5645645-546456', INFO.players[1]='8818282-88859', etc.
+        1. INFO['num_players'] is the number of players taking part in the game session
+        2. INFO['cur_turn'] is an integer giving the current turn count. So for example in the beginning of the game, where nothing has happened, INFO['cur_turn'] = 0. This will be the value until we advance one turn and INFO['cur_turn'] = 1 
+        3. INFO['players'][] is an array of the uuid of the Players of the game session. For example, INFO['players'][0]='5645645-546456', INFO['players'][1]='8818282-88859', etc.
 
 2. It runs the script
 
