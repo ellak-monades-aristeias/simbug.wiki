@@ -1,16 +1,15 @@
 ####/initGameSession/UUID_of_GAME_SESSION
 POST variables: 
 * definitionString: The xml string of the definition file
-* listofPlayers: A JSON array of the participating players, in the form [{'uuid': 'first player uuid', {'uuid': 'second player uuid', ...]players[]
+* listofPlayers: A JSON array of the participating players, in the form [{'uuid': 'first player uuid', {"uuid": "second player uuid", ...]players[]
 Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
-
 
 ####/advanceTurn/UUID_of_GAME_SESSION
 Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
 
 ####/submitChoices/UUID_of_GAME_SESSION
 POST variables:
-* JSON string {player_uuid: array[choice_variable_name: value]}
+* JSON string {"uuid": "the player uuid", "choiceVariables": {"choice_variable1_name ": "value","choice_variable2_name ": "value",...}}
 Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
 
 ####/getWorldState/UUID_of_GAME_SESSION
