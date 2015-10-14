@@ -9,7 +9,7 @@ Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
 
 ####/submitChoices/UUID_of_GAME_SESSION
 POST variables:
-* JSON string {"uuid": "the player uuid", "choiceVariables": {"choice_variable1_name ": "value","choice_variable2_name ": "value",...}}
+* jsonString: {"uuid": "the player uuid", "choiceVariables": {"choice_variable1_name ": "value","choice_variable2_name ": "value",...}}
 Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
 
 ####/getWorldState/UUID_of_GAME_SESSION
