@@ -20,6 +20,6 @@ Returns:
 Returns:
 * JSON string of player variables {user_state_variable_name: value]}
 
-####/getPlayerChoice/UUID_of_GAME_SESSION/UUID_of_PLAYER
+####/getPlayerChoices/UUID_of_GAME_SESSION/UUID_of_PLAYER
 Returns:
 * JSON string of current round player decisions {user_state_variable_name: value]}
