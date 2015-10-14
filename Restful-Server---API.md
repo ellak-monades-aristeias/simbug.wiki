@@ -1,7 +1,7 @@
 ####/initGameSession/UUID_of_GAME_SESSION
 POST variables: 
-* players[], array of uuids
-* definition file (xml)
+* definitionString: The xml string of the definition file
+* listofPlayers: A JSON array of the participating players, in the form [{'uuid': 'first player uuid', {'uuid': 'second player uuid', ...]players[]
 Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
 
 
