@@ -18,4 +18,8 @@ Returns:
 
 ####/getPlayerState/UUID_of_GAME_SESSION/UUID_of_PLAYER
 Returns:
-* JSON string of world variables {user_state_variable_name: value]}
+* JSON string of player variables {user_state_variable_name: value]}
+
+####/getPlayerChoice/UUID_of_GAME_SESSION/UUID_of_PLAYER
+Returns:
+* JSON string of current round player decisions {user_state_variable_name: value]}
