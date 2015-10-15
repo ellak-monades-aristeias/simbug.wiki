@@ -12,13 +12,13 @@ POST variables:
 * jsonString: {"uuid": "the player uuid", "choiceVariables": {"choice_variable1_name ": "value","choice_variable2_name ": "value",...}}
 * Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
 
-####/getWorldState/UUID_of_GAME_SESSION
+####/getWorldState/UUID_of_GAME_SESSION/TURN
 Returns:
-* JSON string of world variables {world_state_variable_name: value]}
+* JSON string of a turn's world state variables {world_state_variable_name: value]}
 
-####/getPlayerState/UUID_of_GAME_SESSION/UUID_of_PLAYER
+####/getPlayerState/UUID_of_GAME_SESSION/UUID_of_PLAYER/TURN
 Returns:
-* JSON string of player variables {user_state_variable_name: value]}
+* JSON string of a turn's player state variables {user_state_variable_name: value]}
 
-####/getPlayerChoices/UUID_of_GAME_SESSION/UUID_of_PLAYER
-* Returns: JSON string of current round player decisions  {status: ['OK', 'ERROR'], errorMessage: 'string', results: {player_choice_var_name1: value, player_choice_var_name2: value, ...}
+####/getPlayerChoices/UUID_of_GAME_SESSION/UUID_of_PLAYER/TURN
+* Returns: JSON string of a turn's player decisions  {status: ['OK', 'ERROR'], errorMessage: 'string', results: {player_choice_var_name1: value, player_choice_var_name2: value, ...}
