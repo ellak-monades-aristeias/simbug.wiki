@@ -13,4 +13,4 @@
   * [API](https://github.com/ellak-monades-aristeias/simbug/wiki/Restful-Server---API)
 * Appendix
   * [Glossary](https://github.com/ellak-monades-aristeias/simbug/wiki/Glossary)
-  * Contributors
+  * [Contributors](https://github.com/ellak-monades-aristeias/simbug/wiki/Contributors)
