@@ -2,7 +2,7 @@
 POST variables: 
 * definitionString: The xml string of the definition file
 * listofPlayers: A JSON array of the participating players, in the form [{'uuid': 'first player uuid', {"uuid": "second player uuid", ...]players[]
-Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
+* Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
 
 ####/advanceTurn/UUID_of_GAME_SESSION
 Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
