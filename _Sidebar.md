@@ -8,7 +8,7 @@
   * [A serious game model] (https://github.com/ellak-monades-aristeias/simbug/wiki/The-Serious-Game-Abstract-Model)
   * [The Definition File](https://github.com/ellak-monades-aristeias/simbug/wiki/The-Definition-File)
 * Restful Server
-  * [Introduction] https://github.com/ellak-monades-aristeias/simbug/wiki/Restful-Server-Introduction
+  * [Introduction](https://github.com/ellak-monades-aristeias/simbug/wiki/Restful-Server-Introduction)
   * [UML Diagrams](https://github.com/ellak-monades-aristeias/simbug/wiki/Restful-Server-UML)
   * [API](https://github.com/ellak-monades-aristeias/simbug/wiki/Restful-Server---API)
 * Appendix
