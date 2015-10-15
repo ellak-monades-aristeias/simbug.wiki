@@ -10,7 +10,7 @@ Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
 ####/submitChoices/UUID_of_GAME_SESSION
 POST variables:
 * jsonString: {"uuid": "the player uuid", "choiceVariables": {"choice_variable1_name ": "value","choice_variable2_name ": "value",...}}
-Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
+* Returns: JSON Array {status: ['OK', 'ERROR'], errorMessage: 'string'}
 
 ####/getWorldState/UUID_of_GAME_SESSION
 Returns:
@@ -21,5 +21,4 @@ Returns:
 * JSON string of player variables {user_state_variable_name: value]}
 
 ####/getPlayerChoices/UUID_of_GAME_SESSION/UUID_of_PLAYER
-Returns:
-* JSON string of current round player decisions {user_state_variable_name: value]}
+* Returns: JSON string of current round player decisions  {status: ['OK', 'ERROR'], errorMessage: 'string', results: {player_choice_var_name1: value, player_choice_var_name2: value, ...}
