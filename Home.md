@@ -8,10 +8,10 @@ SIMBUG is built upon a "serious game model", i.e. an abstract conceptualization 
 
 SIMBUG software infrastructure is also based on the so called 3-tier architecture. So [reading the details](https://github.com/ellak-monades-aristeias/simbug/wiki/The-Three-Tier-Architecture-of-SIMBUG) will give you a clear understanding of the concept of SIMBUG functionality.
 
-Finally, the core of SIMBUG is given in the Open Standard, providing more technical details (see the Table of Contents on the right).
+Finally, the core of SIMBUG is presentedin the Open Standard section, providing more technical details (see the Table of Contents on the right).
 
 ###SIMBUG: An open project
-SIMBUG follow a community development path. Firstly an open standard describing the its functionality is developed, allowing for anyone to contribute. Secondly the project is open source, allowing for anyone to take part its development. Finally an API is developed so that anyone can make his own client implementations.
+SIMBUG follows a community development path. Firstly an open standard describing the its functionality is developed, allowing for anyone to contribute. Secondly the project is open source, allowing for anyone to take part its development. Finally an API is developed so that anyone can make his own client implementations.
 
 ###Acknowledgments
 SIMBUG was initiated by an [ELLAAK](https://ellak.gr/) funded project. The original project consisted of three work-packages
