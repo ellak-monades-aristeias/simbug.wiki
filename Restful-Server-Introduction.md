@@ -2,5 +2,5 @@ Serious Games are usual digital games not primarily or not only to amuse the use
 
 To be effective, this type of games should ensure the four key characteristics of a successful game: challenge, skills exercise, competition and sense of progress (Cruz,2008). The serious games are designed with the intention of improving specific aspects of learning and their users seek this activity based on these expectations.
 Serious games are defined a broader view and so a lot of very different solutions for a
-lot of different appliances existing.
+lot of different appliances existing.![        figure 1. Ben Sawyer , Serious Game Taxonomy](https://drive.google.com/drive/folders/0B9Chzevk-4f_ZWU4STMwSk95SjA)
 
