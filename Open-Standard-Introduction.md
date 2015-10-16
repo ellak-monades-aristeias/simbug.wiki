@@ -15,6 +15,19 @@ A graphic representation of business simulation games presents the business simu
 BGs were first classified by Eilon (Eilon, 1963) in terms of their design characteristics (total enterprise or functional, interacting or non-interacting, computer or non-computer) and according to their expected use: 1) as a part of a general management training program, 2) for selling new techniques or procedures or 3) for conducting research (e.g., on the behaviour of systems, on the decision making processes of individuals, or on the interaction of individuals within a team). Greco M. (Greco M. et al. 2013) provides a summary which includes five macro-categories of BGs taxonomy as follows.
 ![Figure 3. Overview of the five macro-categories of the taxonomy](https://cloud.githubusercontent.com/assets/13544631/10541051/7bce1084-7416-11e5-9669-a734e02237bf.png)
 Greco ‘s taxonomy  consists of close to forty elements for a comprehensive description of a business game. The business game taxonomy can focuses on the goals of each game rather on its technical characteristics.
+##### Biography
+(Cruz, 2008)
+Cruz, W.: Serious Game é um Jogo Sério, 2008.
+
+(Eilon, 1963)
+Eilon, S.: Management Games. Operational Research, 1963
+
+(Greco M. et al. 2013)
+Greco, M., Baldissin, N. and Nonino, F.: An Exploratory Taxonomy of Business Games, 2013
+
+(Schumann, 1997)
+P. L. Schumann, P. H. Anderson, and T. W. Scott : Using computerbased simulation exercises to teach business ethics, Vol. 1: Teaching business ethics, Springer, Netherlands, 1997
+
 
 
 
