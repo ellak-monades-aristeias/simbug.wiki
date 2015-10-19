@@ -22,3 +22,6 @@ Returns:
 
 ####/getPlayerChoices/UUID_of_GAME_SESSION/UUID_of_PLAYER/TURN
 * Returns: JSON string of a turn's player decisions  {status: ['OK', 'ERROR'], errorMessage: 'string', results: {player_choice_var_name1: value, player_choice_var_name2: value, ...}
+
+####getScript/UUID_of_GAME_SESSION
+* Returns the processed script (adding any INFO object before the actual script). It is useful for debugging purposes
