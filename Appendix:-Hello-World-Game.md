@@ -17,7 +17,7 @@ The game finishes after some turns
 The definition file for this game is as follows:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<Definition xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../definition/definition.xsd">
+<Definition xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/ellak-monades-aristeias/simbug/3cbaa7f3d5c065c3ebbaf3866632b62a73219ee9/simbug-server/source/main/java/gr/aua/simbug/definition/definition.xsd">
   <Configuration>
   </Configuration>
   <PlayerChoiceVariables>
@@ -53,11 +53,20 @@ The definition file for this game is as follows:
   </RandomNumberGenerators>
   <ChoicesToStateAlgorithm>
   	<![CDATA[
-				//1. calculate average of all players (world level)
+  	
+  		//0. define
+  		RESULTS = new Object();
+		RESULTS['WorldStateVariables'] = new Object();
+		RESULTS['PlayerStateVariables'] = new Object();
+		RESULTS['PlayerStateVariables']['roundDistanceFromAverage'] = new Object();
+		RESULTS['PlayerStateVariables']['roundRank'] = new Object();
+		RESULTS['PlayerStateVariables']['overallScore'] = new Object();
+  		
+		//1. calculate average of all players (world level)
 		sum=0;
 		for (i = 0; i < INFO['num_players']; i++) {
-			player_id = INFO['players'][i][INFO['cur_turn']];
-		    sum = sum + PLAYER_CHOICE_VARIABLES['numberChoice'][player_id];
+			player_id = INFO['players'][i];
+		    sum = sum + PLAYER_CHOICE_VARIABLES['numberChoice'][player_id][INFO['cur_turn']];
 		}	
 		avg_all = sum/INFO['num_players'];
 		RESULTS['WorldStateVariables']['averageAllPlayers'] = avg_all;
@@ -65,8 +74,8 @@ The definition file for this game is as follows:
 		//2. calculate distance of each player
 		distance = new Array(INFO['num_players']);
 		for (i = 0; i < INFO['num_players']; i++) {
-			player_id = INFO['players'][i][INFO['cur_turn']];
-			distance[i] = Math.abs(avg_all - PLAYER_CHOICE_VARIABLES['numberChoice'][player_id]);
+			player_id = INFO['players'][i];
+			distance[i] = Math.abs(avg_all - PLAYER_CHOICE_VARIABLES['numberChoice'][player_id][INFO['cur_turn']]);
 			RESULTS['PlayerStateVariables']['roundDistanceFromAverage'][player_id] = distance[i];
 		}	 
 		
@@ -76,13 +85,14 @@ The definition file for this game is as follows:
 		
 		rank.sort(function (a, b) { return distance[a] < distance[b] ? 1 : distance[a] > distance[b] ? -1 : 0; });
 		for (i = 0; i < INFO['num_players']; i++) {
+			player_id = INFO['players'][i];
 			RESULTS['PlayerStateVariables']['roundRank'][player_id] = rank[i];
-		}
+			if(INFO['cur_turn']>0) {
+				RESULTS['PlayerStateVariables']['overallScore'][player_id] = rank[i] + PLAYER_STATE_VARIABLES['overallScore'][player_id][INFO['cur_turn']-1];
+			}
+			else {RESULTS['PlayerStateVariables']['overallScore'][player_id] = rank[i];}
+		}		
 		
-		if(INFO['cur_turn']>0) {
-			RESULTS['PlayerStateVariables']['overallScore'][player_id] = rank[i] + PLAYER_STATE_VARIABLES['overallScore'][player_id][INFO['cur_turn']-1];
-		}
-		else {RESULTS['PlayerStateVariables']['overallScore'][player_id] = rank[i];}
 				
 	]]>
   
