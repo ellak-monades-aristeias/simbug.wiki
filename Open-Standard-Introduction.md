@@ -1,8 +1,7 @@
-# Introduction
 The gaming simulation is put together by people who developed it for a particular reason. The reason is simply to earn a profit, to satisfy a client’s demands or it may also be seen as a creative challenge. It is easier to analyze a simulation game by looking at its nature as a field of science and its design process, whether individual and situation specific. Over the years, detailed BGs developed by academics or specialized private developers faced the competition of challenging “amusement” games about business or management which were most of the times developed without any ambition of teaching business skills or properly simulating a real competitive environment (e.g. OIL BARONS or SID MEIER’S RAILROAD TYCOON). Such market fragmentation has generated confusion as to what kind of serious games can be called “business games” (Greco M. et al. 2013).
-## Taxonomy of Serious Games
-Serious Games are usual digital games not primarily or not only to amuse the user, but it is always a concrete aim of that kind of games to amuse. Serious games try to  allocate information or education. A serious game tries to offer a balanced possibility for an authentic and amusing learning. Genre, technology, platform and target group are changing. At the end the user decides in his way to use the game what it means to
-him.
+
+#### Taxonomy of Serious Games
+Serious Games are usual digital games not primarily or not only to amuse the user, but it is always a concrete aim of that kind of games to amuse. Serious games try to  allocate information or education. A serious game tries to offer a balanced possibility for an authentic and amusing learning. Genre, technology, platform and target group are changing. At the end the user decides in his way to use the game what it means to him.
 To be effective, this type of games should ensure the four key characteristics of a successful game: challenge, skills exercise, competition and sense of progress (Cruz,2008). The serious games are designed with the intention of improving specific aspects of learning and their users seek this activity based on these expectations.
 Serious games are defined a broader view and so a lot of very different solutions for a lot of different appliances existing, here is an exemplary overview.
 ![Figure 1. Ben Sawyer , Serious Game Taxonomy](https://cloud.githubusercontent.com/assets/13544631/10541026/5d0940ec-7416-11e5-8f3c-17515879e6a0.png)
@@ -15,7 +14,7 @@ A graphic representation of business simulation games presents the business simu
 BGs were first classified by Eilon (Eilon, 1963) in terms of their design characteristics (total enterprise or functional, interacting or non-interacting, computer or non-computer) and according to their expected use: 1) as a part of a general management training program, 2) for selling new techniques or procedures or 3) for conducting research (e.g., on the behaviour of systems, on the decision making processes of individuals, or on the interaction of individuals within a team). Greco M. (Greco M. et al. 2013) provides a summary which includes five macro-categories of BGs taxonomy as follows.
 ![Figure 3. Overview of the five macro-categories of the taxonomy](https://cloud.githubusercontent.com/assets/13544631/10541051/7bce1084-7416-11e5-9669-a734e02237bf.png)
 Greco ‘s taxonomy  consists of close to forty elements for a comprehensive description of a business game. The business game taxonomy can focuses on the goals of each game rather on its technical characteristics.
-##### Biography
+##### References
 (Cruz, 2008)
 Cruz, W.: Serious Game é um Jogo Sério, 2008.
 
