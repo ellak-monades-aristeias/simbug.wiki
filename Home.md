@@ -14,7 +14,7 @@ Finally, the core of SIMBUG is presentedin the Open Standard section, providing 
 SIMBUG follows a community development path. Firstly an open standard describing the its functionality is developed, allowing for anyone to contribute. Secondly the project is open source, allowing for anyone to take part its development. Finally an API is developed so that anyone can make his own client implementations.
 
 ###Acknowledgments
-SIMBUG was initiated by an [ELLAAK](https://ellak.gr/) funded project. The original project consisted of three work-packages
+SIMBUG was initiated by an [MA-ELAAK](https://ma.ellak.gr/) funded project. The original project consisted of three work-packages
 
 1. Compiling a computerized business games open standard
 2. Developing a RESTful server that serves SIMBUGs, following the developed standard
