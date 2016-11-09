@@ -7,6 +7,7 @@ A game definition file is an xml file containing the structural elements of a ga
 *  WorldStateVariables
 *  ExternalParameters
 *  RandomNumberGenerators
+*  InitializeStatesAlgorithm
 *  ChoicesToStateAlgorithm
 
 On can validate his/hers game definition file through [this xsd schema](https://github.com/ellak-monades-aristeias/simbug/blob/master/simbug-server/source/main/java/gr/aua/simbug/definition/definition.xsd).
@@ -36,6 +37,9 @@ This will not be implemented in the current version of SIMBUG RESTful server.
 ####RandomNumberGenerators
 User-defined random number Generators (i.e. one can create a gaussian random number generator).
 This will not be implemented in the current version of SIMBUG RESTful server.
+
+####InitializeStatesAlgorithm
+This is the initialization algorithm, written in javascript, for giving initial values to player states
 
 ####ChoicesToStateAlgorithm
 This is the algorithm, written in javascript, defining the feedback loop between the player choices and the state variables (players' and world)
