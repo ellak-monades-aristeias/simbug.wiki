@@ -49,7 +49,7 @@ The RESTful server runs this script in the follow steps:
    1. all Configuration parameters in the object CONFIG[**par**], where **par** is the name of the ConfigurationParameter
    2. all PlayerChoiceVariables in the object PLAYER_CHOICE_VARIABLES[**var**][**pl**][**r**] where **var** is the name of the PlayerChoiceVariable, **pl** is the uuid of a player and  **r** is the round number. Thus the algorithm has access to the full history (up to the current turn of the game) of choices of all players
    3. all PlayerStateVariables in the object PLAYER_STATE_VARIABLES[**var**][**pl**][**r**]. Be careful that for the current turn the state variables are not yet defined
-   4. all WorldStateVariables in the object WORLD_STATE_VARIABLES[**var**][**pl**][**r**]
+   4. all WorldStateVariables in the object WORLD_STATE_VARIABLES[**var**][**r**]
    5. a special object called INFO, where 
         1. INFO['num_players'] is the number of players taking part in the game session
         2. INFO['cur_turn'] is an integer giving the current turn count. So for example in the beginning of the game, where nothing has happened, INFO['cur_turn'] = 0. This will be the value until we advance one turn and INFO['cur_turn'] = 1 
